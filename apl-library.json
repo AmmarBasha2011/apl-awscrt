@@ -1,0 +1,20 @@
+{
+  "name": "awscrt",
+  "package": "awscrt",
+  "version": "1.0.0",
+  "title": "مكتبة awscrt — مكتبة awscrt للغة APL للغة APL",
+  "description": "مكتبة awscrt للغة APL. كلمات عربية للغة APL تلف حزمة awscrt.",
+  "entry": "awscrt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "awscrt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "awscrt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-awscrt"
+}
