@@ -3,7 +3,7 @@
  "package": "awscrt",
  "version": "1.0.0",
  "title": "مكتبة awscrt للغة APL",
- "description": "مكتبة awscrt للغة APL. كلمات عربية للغة APL تلف حزمة awscrt.",
+ "description": "وقت تشغيل AWS المشترك بأسماء عربية: توقيع الطلبات وأنواع التوقيع وقيم الحمولة.",
  "entry": "awscrt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
